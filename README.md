@@ -34,6 +34,29 @@ Power Query · DAX · Data Modeling · KPI Development · Interactive Dashboards
 
 ## Featured Projects
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/cyber-rachel/fifa-world-cup-analytics"><img src="https://raw.githubusercontent.com/cyber-rachel/fifa-world-cup-analytics/HEAD/images/homepage.png" alt="FIFA World Cup Analytics" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/fifa-world-cup-analytics">FIFA World Cup Analytics</a></b><br><sub>Python · MySQL · Power BI</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis"><img src="https://raw.githubusercontent.com/cyber-rachel/ghana-beverage-distribution-analysis/HEAD/images/dashboard.png" alt="Ghana Beverage Distribution Analysis" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis">Ghana Beverage Distribution Analysis</a></b><br><sub>Excel · Power Query · Power Pivot · DAX</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard"><img src="https://raw.githubusercontent.com/cyber-rachel/E-Commerce-Sales-Dashboard/HEAD/images/dashboard_overview.png" alt="E-Commerce Sales Dashboard" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard">E-Commerce Sales Dashboard</a></b><br><sub>Power BI · DAX · Sales Analytics</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/cyber-rachel/food-delivery-analytics-report"><img src="https://raw.githubusercontent.com/cyber-rachel/food-delivery-analytics-report/HEAD/Images/homepage.png" alt="Food Delivery Analytics" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/food-delivery-analytics-report">Food Delivery Analytics</a></b><br><sub>Power BI · Data Visualization</sub>
+</td>
+</tr>
+</table>
+
 ### 01. FIFA World Cup Analytics
 
 **Python | MySQL | Power BI | Predictive Analytics**
@@ -54,7 +77,17 @@ An end-to-end Excel project on 9,500 sales lines from a (synthetic) beverage dis
 
 ---
 
-### 03. Football Analytics Hub
+### 03. E-Commerce Sales Dashboard
+
+**Power BI | DAX | Sales Analytics**
+
+An interactive Power BI dashboard analysing sales, profit, product performance, country-level sales and e-commerce platforms, with KPI cards, filters, and findings and recommendations.
+
+[View Project](https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard)
+
+---
+
+### 04. Football Analytics Hub
 
 **Power BI | Python | Data Visualization**
 
@@ -64,7 +97,7 @@ Analysis of domestic performance, Champions League success, and squad value acro
 
 ---
 
-### 04. Sales Analytics Excel Dashboard
+### 05. Sales Analytics Excel Dashboard
 
 **Microsoft Excel | Pivot Tables | Pivot Charts | KPI Analysis**
 
@@ -74,7 +107,7 @@ An interactive Excel dashboard built from 500 sales records, analyzing sales per
 
 ---
 
-### 05. Food Delivery Analytics
+### 06. Food Delivery Analytics
 
 **Power BI | Data Analysis | Data Visualization**
 
@@ -84,7 +117,7 @@ An interactive Power BI report analyzing customer behavior, restaurant performan
 
 ---
 
-### 06. AI Jobs Market Analysis
+### 07. AI Jobs Market Analysis
 
 **Power BI | Power Query | DAX**
 
@@ -94,23 +127,13 @@ Interactive analysis of global AI job market trends, salaries, work arrangements
 
 ---
 
-### 07. FC Barcelona Performance Analytics
+### 08. FC Barcelona Performance Analytics
 
 **Microsoft Excel | Data Analysis | Dashboard Development**
 
 An Excel-based FC Barcelona performance analysis covering match results, goals, possession, competitions, home and away performance, and match factors.
 
 [View Project](https://github.com/cyber-rachel/fc-barcelona-performance-analytics)
-
----
-
-### 08. Ghana Health Service Analytics
-
-**Power BI | Healthcare Analytics | Data Visualization**
-
-An interactive Power BI report analyzing patient visits, healthcare revenue, insurance coverage, and operational performance across Ghana Health Service facilities.
-
-[View Project](https://github.com/cyber-rachel/ghana-health-service-analytics)
 
 ---
 
@@ -138,6 +161,9 @@ Analysis of sales performance, revenue, profitability, product economics, region
 
 | Project | Focus |
 | --- | --- |
+| [Ghana Health Service Analytics](https://github.com/cyber-rachel/ghana-health-service-analytics) | Power BI: patient visits, healthcare revenue, insurance coverage and facility operations across Ghana |
+| [HR Analytics Dashboard](https://github.com/cyber-rachel/HR-Analytics-Power-BI) | Power BI: employee demographics, workforce composition and attrition (1,480 employees) |
+| [Financial Analytics Dashboard](https://github.com/cyber-rachel/Financial-Analytics-Dashboard) | Power BI: revenue, expenses, profit, products, regions, channels and customer satisfaction |
 | [Marketing Campaign Analysis](https://github.com/cyber-rachel/marketing-campaign-analysis) | Marketing campaign performance and business insights |
 | [African Household Socioeconomic Analysis](https://github.com/cyber-rachel/african-household-socioeconomic-analysis) | Household income, education, digital access, healthcare, agriculture, and environmental indicators |
 | [Restaurant Order Analysis](https://github.com/cyber-rachel/restaurant-order-analysis) | Restaurant revenue, menu performance, customer behavior, and operational patterns |
