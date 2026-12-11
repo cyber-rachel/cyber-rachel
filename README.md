@@ -37,27 +37,37 @@ Power Query · DAX · Data Modeling · KPI Development · Interactive Dashboards
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/cyber-rachel/fifa-world-cup-analytics"><img src="https://raw.githubusercontent.com/cyber-rachel/fifa-world-cup-analytics/HEAD/images/homepage.png" alt="FIFA World Cup Analytics" width="100%"></a>
-<br><b><a href="https://github.com/cyber-rachel/fifa-world-cup-analytics">FIFA World Cup Analytics</a></b><br><sub>Python · MySQL · Power BI</sub>
+<a href="https://github.com/cyber-rachel/bizgrow-product-analytics"><img src="https://raw.githubusercontent.com/cyber-rachel/bizgrow-product-analytics/HEAD/images/overview.png" alt="BizGrow Product Analytics" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/bizgrow-product-analytics">BizGrow Product Analytics</a></b><br><sub>MySQL · Power BI · DAX · Product Analytics</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis"><img src="https://raw.githubusercontent.com/cyber-rachel/ghana-beverage-distribution-analysis/HEAD/images/dashboard.png" alt="Ghana Beverage Distribution Analysis" width="100%"></a>
-<br><b><a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis">Ghana Beverage Distribution Analysis</a></b><br><sub>Excel · Power Query · Power Pivot · DAX</sub>
+<a href="https://github.com/cyber-rachel/fifa-world-cup-analytics"><img src="https://raw.githubusercontent.com/cyber-rachel/fifa-world-cup-analytics/HEAD/images/homepage.png" alt="FIFA World Cup Analytics" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/fifa-world-cup-analytics">FIFA World Cup Analytics</a></b><br><sub>Python · MySQL · Power BI</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard"><img src="https://raw.githubusercontent.com/cyber-rachel/E-Commerce-Sales-Dashboard/HEAD/images/dashboard_overview.png" alt="E-Commerce Sales Dashboard" width="100%"></a>
-<br><b><a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard">E-Commerce Sales Dashboard</a></b><br><sub>Power BI · DAX · Sales Analytics</sub>
+<a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis"><img src="https://raw.githubusercontent.com/cyber-rachel/ghana-beverage-distribution-analysis/HEAD/images/dashboard.png" alt="Ghana Beverage Distribution Analysis" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/ghana-beverage-distribution-analysis">Ghana Beverage Distribution Analysis</a></b><br><sub>Excel · Power Query · Power Pivot · DAX</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/cyber-rachel/food-delivery-analytics-report"><img src="https://raw.githubusercontent.com/cyber-rachel/food-delivery-analytics-report/HEAD/Images/homepage.png" alt="Food Delivery Analytics" width="100%"></a>
-<br><b><a href="https://github.com/cyber-rachel/food-delivery-analytics-report">Food Delivery Analytics</a></b><br><sub>Power BI · Data Visualization</sub>
+<a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard"><img src="https://raw.githubusercontent.com/cyber-rachel/E-Commerce-Sales-Dashboard/HEAD/images/dashboard_overview.png" alt="E-Commerce Sales Dashboard" width="100%"></a>
+<br><b><a href="https://github.com/cyber-rachel/E-Commerce-Sales-Dashboard">E-Commerce Sales Dashboard</a></b><br><sub>Power BI · DAX · Sales Analytics</sub>
 </td>
 </tr>
 </table>
 
-### 01. FIFA World Cup Analytics
+### 01. BizGrow Product Analytics
+
+**MySQL | Power BI | DAX | Product Analytics**
+
+Product analytics for a (synthetic) learning app for entrepreneurs: 9 SQL data quality checks and a daily tracking monitor that caught a 3-day Android outage, then a four-page Power BI report on the signup-to-funding funnel, monthly cohort retention, week-4 retention by channel and device, and mentor-feature adoption.
+
+[View Project](https://github.com/cyber-rachel/bizgrow-product-analytics)
+
+---
+
+### 02. FIFA World Cup Analytics
 
 **Python | MySQL | Power BI | Predictive Analytics**
 
@@ -67,7 +77,7 @@ An end-to-end football analytics project exploring FIFA World Cup history, team 
 
 ---
 
-### 02. Ghana Beverage Distribution Analysis
+### 03. Ghana Beverage Distribution Analysis
 
 **Microsoft Excel | Power Query | Power Pivot | DAX**
 
@@ -77,7 +87,7 @@ An end-to-end Excel project on 9,500 sales lines from a (synthetic) beverage dis
 
 ---
 
-### 03. E-Commerce Sales Dashboard
+### 04. E-Commerce Sales Dashboard
 
 **Power BI | DAX | Sales Analytics**
 
@@ -87,7 +97,7 @@ An interactive Power BI dashboard analysing sales, profit, product performance, 
 
 ---
 
-### 04. Football Analytics Hub
+### 05. Football Analytics Hub
 
 **Power BI | Python | Data Visualization**
 
@@ -97,7 +107,7 @@ Analysis of domestic performance, Champions League success, and squad value acro
 
 ---
 
-### 05. Sales Analytics Excel Dashboard
+### 06. Sales Analytics Excel Dashboard
 
 **Microsoft Excel | Pivot Tables | Pivot Charts | KPI Analysis**
 
@@ -107,7 +117,7 @@ An interactive Excel dashboard built from 500 sales records, analyzing sales per
 
 ---
 
-### 06. Food Delivery Analytics
+### 07. Food Delivery Analytics
 
 **Power BI | Data Analysis | Data Visualization**
 
@@ -117,7 +127,7 @@ An interactive Power BI report analyzing customer behavior, restaurant performan
 
 ---
 
-### 07. AI Jobs Market Analysis
+### 08. AI Jobs Market Analysis
 
 **Power BI | Power Query | DAX**
 
@@ -127,7 +137,7 @@ Interactive analysis of global AI job market trends, salaries, work arrangements
 
 ---
 
-### 08. FC Barcelona Performance Analytics
+### 09. FC Barcelona Performance Analytics
 
 **Microsoft Excel | Data Analysis | Dashboard Development**
 
@@ -137,7 +147,7 @@ An Excel-based FC Barcelona performance analysis covering match results, goals, 
 
 ---
 
-### 09. Car Sales Commission Analytics
+### 10. Car Sales Commission Analytics
 
 **Microsoft Excel | Sales Analysis | Commission Analytics**
 
@@ -147,7 +157,7 @@ An analytical project focused on car sales performance and commission-related in
 
 ---
 
-### 10. Sales & Financial SQL Analysis
+### 11. Sales & Financial SQL Analysis
 
 **MySQL | Advanced SQL | Data Analysis**
 
